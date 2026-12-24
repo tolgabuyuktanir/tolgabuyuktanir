@@ -13,10 +13,10 @@
 <text x="24" y="36" class="t">Most used languages</text>
 <clipPath id="bar"><rect x="24" y="56" width="447" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
 <rect x="24.00" y="56" width="425.42" height="10" fill="#3572A5"/>
-<rect x="448.92" y="56" width="10.05" height="10" fill="#f1e05a"/>
-<rect x="458.47" y="56" width="3.97" height="10" fill="#e34c26"/>
+<rect x="448.92" y="56" width="10.07" height="10" fill="#f1e05a"/>
+<rect x="458.48" y="56" width="3.96" height="10" fill="#e34c26"/>
 <rect x="461.94" y="56" width="3.54" height="10" fill="#663399"/>
-<rect x="464.98" y="56" width="3.48" height="10" fill="#555555"/>
+<rect x="464.99" y="56" width="3.47" height="10" fill="#555555"/>
 <rect x="467.96" y="56" width="2.15" height="10" fill="#f34b7d"/>
 <rect x="469.61" y="56" width="1.58" height="10" fill="#b07219"/>
 <rect x="470.69" y="56" width="0.81" height="10" fill="#DA5B0B"/>
